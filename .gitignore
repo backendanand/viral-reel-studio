@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Rendered output
+export/
+*.mp4
+*.mov
+
+# Generated / large audio artifacts
+*.wav
+
+# Source reference footage
+style reference/
+raw footage/*.mp4
+raw footage/*.mov
+
+# OS / editor
+.DS_Store
+Thumbs.db
+Thumbs.db:encryptable
+
+# Temporary edits
+*.tmp
+*.temp
+*~

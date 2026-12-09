@@ -1,0 +1,554 @@
+{
+  "config": {
+    "name": "mind-v2-preview",
+    "idea": "raw footage\\idea.txt",
+    "preset": "presets\\fast-card-female.json",
+    "badge": "🧠 दिमागी सच",
+    "handle": "@viral.studio",
+    "theme": "crimson",
+    "accent": null,
+    "caption_mode": "cardHighlight",
+    "words_per_caption": 3,
+    "font_scale": 0.95,
+    "voice": "hi-IN-SwaraNeural",
+    "rate": "+12%",
+    "pitch": "+2Hz",
+    "pause": 0.16,
+    "bgm_style": "upbeat",
+    "bgm_volume": 0.6,
+    "lufs": -14.1,
+    "transition_ms": 100,
+    "resolution": "1080x1920",
+    "fps": 30,
+    "no_progress": false,
+    "dry_run": true,
+    "show_progress": true
+  },
+  "duration": 58.568,
+  "beats": [
+    {
+      "key": "scene_1_hook_0_5_sec",
+      "label": "Scene 1 – HOOK (0–5 sec)",
+      "text": "एक ऐसी चीज़ है जो आपको हर दिन धोखा देती है... और वो है आपका अपना दिमाग!",
+      "index": 0,
+      "start": 0.0,
+      "end": 7.056
+    },
+    {
+      "key": "scene_2_curiosity_5_",
+      "label": "Scene 2 – CURIOSITY (5–15 sec)",
+      "text": "कभी ऐसा हुआ है कि किसी ने आपको कुछ कहा और आप पूरी रात उसी बात के बारे में सोचते रहे?",
+      "index": 1,
+      "start": 7.216,
+      "end": 14.056
+    },
+    {
+      "key": "scene_3_reality_chec",
+      "label": "Scene 3 – REALITY CHECK (15–30 sec)",
+      "text": "असल में हमारा दिमाग हर बात को सच नहीं मानता। कई बार वो अधूरी जानकारी के आधार पर अपनी कहानी बना लेता है। और हम उसी कहानी को सच समझने लगते हैं।",
+      "index": 2,
+      "start": 14.216,
+      "end": 26.24
+    },
+    {
+      "key": "scene_4_comparison_3",
+      "label": "Scene 4 – COMPARISON (30–45 sec)",
+      "text": "किसी ने आपका मैसेज देख लिया लेकिन Reply नहीं किया। आपका दिमाग तुरंत सोचने लगता है कि शायद वो नाराज़ है... शायद उसे आपसे बात नहीं करनी। जबकि हो सकता है वो सिर्फ Busy हो!",
+      "index": 3,
+      "start": 26.4,
+      "end": 41.328
+    },
+    {
+      "key": "scene_5_impact_45_55",
+      "label": "Scene 5 – IMPACT (45–55 sec)",
+      "text": "याद रखिए... हर वो चीज़ सच नहीं होती जो आपका दिमाग आपको सोचने पर मजबूर करता है।",
+      "index": 4,
+      "start": 41.488,
+      "end": 48.712
+    },
+    {
+      "key": "scene_6_cta_55_60_se",
+      "label": "Scene 6 – CTA (55–60 sec)",
+      "text": "सोचने से पहले सच जानिए। क्योंकि कभी-कभी हमारी सबसे बड़ी परेशानी... हमारी अपनी सोच होती है!",
+      "index": 5,
+      "start": 48.872,
+      "end": 57.968
+    }
+  ],
+  "chunks": [
+    {
+      "start": 0.0,
+      "end": 0.8,
+      "words": [
+        "एक",
+        "ऐसी",
+        "चीज़"
+      ],
+      "highlightIndex": 2
+    },
+    {
+      "start": 0.8,
+      "end": 1.62,
+      "words": [
+        "है",
+        "जो",
+        "आपको"
+      ],
+      "highlightIndex": 2
+    },
+    {
+      "start": 1.62,
+      "end": 2.52,
+      "words": [
+        "हर",
+        "दिन",
+        "धोखा"
+      ],
+      "highlightIndex": 2
+    },
+    {
+      "start": 2.52,
+      "end": 4.3,
+      "words": [
+        "देती",
+        "है",
+        "और"
+      ],
+      "highlightIndex": 0
+    },
+    {
+      "start": 4.3,
+      "end": 4.98,
+      "words": [
+        "वो",
+        "है",
+        "आपका"
+      ],
+      "highlightIndex": 2
+    },
+    {
+      "start": 4.98,
+      "end": 7.056,
+      "words": [
+        "अपना",
+        "दिमाग!"
+      ],
+      "highlightIndex": 1
+    },
+    {
+      "start": 7.216,
+      "end": 8.36,
+      "words": [
+        "कभी",
+        "ऐसा",
+        "हुआ"
+      ],
+      "highlightIndex": 0
+    },
+    {
+      "start": 8.36,
+      "end": 9.08,
+      "words": [
+        "है",
+        "कि",
+        "किसी"
+      ],
+      "highlightIndex": 2
+    },
+    {
+      "start": 9.08,
+      "end": 9.9,
+      "words": [
+        "ने",
+        "आपको",
+        "कुछ"
+      ],
+      "highlightIndex": 1
+    },
+    {
+      "start": 9.9,
+      "end": 10.82,
+      "words": [
+        "कहा",
+        "और",
+        "आप"
+      ],
+      "highlightIndex": 0
+    },
+    {
+      "start": 10.82,
+      "end": 11.76,
+      "words": [
+        "पूरी",
+        "रात",
+        "उसी"
+      ],
+      "highlightIndex": 0
+    },
+    {
+      "start": 11.76,
+      "end": 12.48,
+      "words": [
+        "बात",
+        "के",
+        "बारे"
+      ],
+      "highlightIndex": 2
+    },
+    {
+      "start": 12.48,
+      "end": 14.056,
+      "words": [
+        "में",
+        "सोचते",
+        "रहे?"
+      ],
+      "highlightIndex": 1
+    },
+    {
+      "start": 14.216,
+      "end": 14.9,
+      "words": [
+        "असल",
+        "में",
+        "हमारा"
+      ],
+      "highlightIndex": 2
+    },
+    {
+      "start": 14.9,
+      "end": 15.92,
+      "words": [
+        "दिमाग",
+        "हर",
+        "बात"
+      ],
+      "highlightIndex": 0
+    },
+    {
+      "start": 15.92,
+      "end": 16.58,
+      "words": [
+        "को",
+        "सच",
+        "नहीं"
+      ],
+      "highlightIndex": 2
+    },
+    {
+      "start": 16.58,
+      "end": 18.36,
+      "words": [
+        "मानता।",
+        "कई",
+        "बार"
+      ],
+      "highlightIndex": 0
+    },
+    {
+      "start": 18.36,
+      "end": 19.3,
+      "words": [
+        "वो",
+        "अधूरी",
+        "जानकारी"
+      ],
+      "highlightIndex": 2
+    },
+    {
+      "start": 19.3,
+      "end": 20.46,
+      "words": [
+        "के",
+        "आधार",
+        "पर"
+      ],
+      "highlightIndex": 1
+    },
+    {
+      "start": 20.46,
+      "end": 21.36,
+      "words": [
+        "अपनी",
+        "कहानी",
+        "बना"
+      ],
+      "highlightIndex": 1
+    },
+    {
+      "start": 21.36,
+      "end": 23.0,
+      "words": [
+        "लेता",
+        "है।",
+        "और"
+      ],
+      "highlightIndex": 0
+    },
+    {
+      "start": 23.0,
+      "end": 23.62,
+      "words": [
+        "हम",
+        "उसी",
+        "कहानी"
+      ],
+      "highlightIndex": 2
+    },
+    {
+      "start": 23.62,
+      "end": 24.44,
+      "words": [
+        "को",
+        "सच",
+        "समझने"
+      ],
+      "highlightIndex": 2
+    },
+    {
+      "start": 24.44,
+      "end": 26.24,
+      "words": [
+        "लगते",
+        "हैं।"
+      ],
+      "highlightIndex": 0
+    },
+    {
+      "start": 26.4,
+      "end": 27.46,
+      "words": [
+        "किसी",
+        "ने",
+        "आपका"
+      ],
+      "highlightIndex": 0
+    },
+    {
+      "start": 27.46,
+      "end": 28.42,
+      "words": [
+        "मैसेज",
+        "देख",
+        "लिया"
+      ],
+      "highlightIndex": 0
+    },
+    {
+      "start": 28.42,
+      "end": 29.52,
+      "words": [
+        "लेकिन",
+        "Reply",
+        "नहीं"
+      ],
+      "highlightIndex": 0
+    },
+    {
+      "start": 29.52,
+      "end": 31.52,
+      "words": [
+        "किया।",
+        "आपका",
+        "दिमाग"
+      ],
+      "highlightIndex": 2
+    },
+    {
+      "start": 31.52,
+      "end": 32.66,
+      "words": [
+        "तुरंत",
+        "सोचने",
+        "लगता"
+      ],
+      "highlightIndex": 0
+    },
+    {
+      "start": 32.66,
+      "end": 33.5,
+      "words": [
+        "है",
+        "कि",
+        "शायद"
+      ],
+      "highlightIndex": 2
+    },
+    {
+      "start": 33.5,
+      "end": 35.08,
+      "words": [
+        "वो",
+        "नाराज़",
+        "है"
+      ],
+      "highlightIndex": 1
+    },
+    {
+      "start": 35.08,
+      "end": 36.2,
+      "words": [
+        "शायद",
+        "उसे",
+        "आपसे"
+      ],
+      "highlightIndex": 0
+    },
+    {
+      "start": 36.2,
+      "end": 36.92,
+      "words": [
+        "बात",
+        "नहीं",
+        "करनी।"
+      ],
+      "highlightIndex": 1
+    },
+    {
+      "start": 36.92,
+      "end": 38.62,
+      "words": [
+        "जबकि",
+        "हो",
+        "सकता"
+      ],
+      "highlightIndex": 0
+    },
+    {
+      "start": 38.62,
+      "end": 39.32,
+      "words": [
+        "है",
+        "वो",
+        "सिर्फ"
+      ],
+      "highlightIndex": 2
+    },
+    {
+      "start": 39.32,
+      "end": 41.328,
+      "words": [
+        "Busy",
+        "हो!"
+      ],
+      "highlightIndex": 0
+    },
+    {
+      "start": 41.488,
+      "end": 43.46,
+      "words": [
+        "याद",
+        "रखिए",
+        "हर"
+      ],
+      "highlightIndex": 1
+    },
+    {
+      "start": 43.46,
+      "end": 44.06,
+      "words": [
+        "वो",
+        "चीज़",
+        "सच"
+      ],
+      "highlightIndex": 1
+    },
+    {
+      "start": 44.06,
+      "end": 44.9,
+      "words": [
+        "नहीं",
+        "होती",
+        "जो"
+      ],
+      "highlightIndex": 0
+    },
+    {
+      "start": 44.9,
+      "end": 45.94,
+      "words": [
+        "आपका",
+        "दिमाग",
+        "आपको"
+      ],
+      "highlightIndex": 1
+    },
+    {
+      "start": 45.94,
+      "end": 46.72,
+      "words": [
+        "सोचने",
+        "पर",
+        "मजबूर"
+      ],
+      "highlightIndex": 0
+    },
+    {
+      "start": 46.72,
+      "end": 48.712,
+      "words": [
+        "करता",
+        "है।"
+      ],
+      "highlightIndex": 0
+    },
+    {
+      "start": 48.872,
+      "end": 49.82,
+      "words": [
+        "सोचने",
+        "से",
+        "पहले"
+      ],
+      "highlightIndex": 0
+    },
+    {
+      "start": 49.82,
+      "end": 51.82,
+      "words": [
+        "सच",
+        "जानिए।",
+        "क्योंकि"
+      ],
+      "highlightIndex": 2
+    },
+    {
+      "start": 51.82,
+      "end": 52.84,
+      "words": [
+        "कभी-कभी",
+        "हमारी",
+        "सबसे"
+      ],
+      "highlightIndex": 0
+    },
+    {
+      "start": 52.84,
+      "end": 54.0,
+      "words": [
+        "बड़ी",
+        "परेशानी",
+        "हमारी"
+      ],
+      "highlightIndex": 1
+    },
+    {
+      "start": 54.0,
+      "end": 56.42,
+      "words": [
+        "अपनी",
+        "सोच",
+        "होती"
+      ],
+      "highlightIndex": 0
+    },
+    {
+      "start": 56.42,
+      "end": 57.968,
+      "words": [
+        "है!"
+      ],
+      "highlightIndex": 0
+    }
+  ]
+}

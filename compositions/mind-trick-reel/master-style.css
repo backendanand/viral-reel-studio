@@ -1,0 +1,224 @@
+/* Viral Reel Master Style Sheet — Hyperframes CSS Tokens & Components
+ * Derived from style reference/01.mp4, 02.mp4, 03.mp4 (9:16 vertical, 30fps)
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@600;700;800&family=Poppins:wght@600;700;800&display=swap');
+
+:root {
+  --vr-width: 1080px;
+  --vr-height: 1920px;
+
+  --vr-bg-dark: #0d1126;
+  --vr-bg-twilight: #1b1f3b;
+  --vr-surface-card: #ffffff;
+  --vr-surface-lower: #0f1322;
+
+  --vr-text-light: #ffffff;
+  --vr-text-dark: #1a1d2e;
+  --vr-accent-gold: #f7c531;
+  --vr-accent-crimson: #e63946;
+  --vr-accent-teal: #2ec4b6;
+  --vr-accent-orange: #ff6b35;
+  --vr-overlay-dim: rgba(10, 14, 30, 0.72);
+
+  --vr-font-main: 'Noto Sans Devanagari', 'Poppins', system-ui, sans-serif;
+  --vr-ease-snap: cubic-bezier(0.22, 1, 0.36, 1);
+  --vr-ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.vr-reel-canvas {
+  position: relative;
+  width: var(--vr-width);
+  height: var(--vr-height);
+  overflow: hidden;
+  background: linear-gradient(180deg, var(--vr-bg-dark) 0%, var(--vr-bg-twilight) 65%, #16192e 100%);
+  font-family: var(--vr-font-main);
+  color: var(--vr-text-light);
+}
+
+/* Zone 1: Top Topic Pill (4% - 11%) */
+.vr-top-pill-wrap {
+  position: absolute;
+  top: 4.5%;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  z-index: 30;
+}
+
+.vr-top-pill {
+  background: var(--vr-accent-gold);
+  color: var(--vr-text-dark);
+  font-size: 34px;
+  font-weight: 800;
+  padding: 12px 34px;
+  border-radius: 999px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+  letter-spacing: 0.3px;
+}
+
+/* Zone 2: Center Storytelling Stage (12% - 68%) */
+.vr-stage {
+  position: absolute;
+  top: 12%;
+  left: 0;
+  width: 100%;
+  height: 56%;
+  overflow: hidden;
+  z-index: 10;
+}
+
+.vr-scene {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Zone 3: Caption Styles (69% - 86%) */
+.vr-caption-zone {
+  position: absolute;
+  top: 69%;
+  left: 6%;
+  right: 6%;
+  height: 17%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  z-index: 30;
+}
+
+/* Mode A: Stroke Pop (Ref 01) */
+.vr-caption-stroke {
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--vr-text-light);
+  text-shadow:
+    0 4px 14px rgba(0, 0, 0, 0.9),
+    0 0 6px rgba(0, 0, 0, 0.95);
+}
+
+.vr-caption-stroke .hl {
+  color: var(--vr-accent-gold);
+}
+
+/* Mode B: Card Highlight (Ref 02) */
+.vr-caption-card {
+  background: var(--vr-surface-card);
+  color: var(--vr-text-dark);
+  font-size: 56px;
+  font-weight: 800;
+  line-height: 1.25;
+  padding: 20px 38px;
+  border-radius: 22px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.38);
+}
+
+.vr-caption-card .hl {
+  color: var(--vr-accent-crimson);
+}
+
+.vr-sub-pill {
+  margin-top: 16px;
+  background: var(--vr-accent-crimson);
+  color: var(--vr-text-light);
+  font-size: 36px;
+  font-weight: 700;
+  padding: 10px 28px;
+  border-radius: 999px;
+}
+
+/* Mode C: Lower-Third Bar + Progress (Ref 03) */
+.vr-lower-third {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 16%;
+  background: var(--vr-surface-lower);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 6%;
+  z-index: 30;
+}
+
+.vr-progress-track {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.vr-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--vr-accent-orange), var(--vr-accent-gold));
+}
+
+.vr-lower-third-text {
+  font-size: 56px;
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--vr-text-light);
+  text-align: center;
+}
+
+.vr-lower-third-text .hl {
+  color: var(--vr-accent-gold);
+}
+
+/* Zone 4: Handle Watermark (88% - 93%) */
+.vr-watermark {
+  position: absolute;
+  bottom: 4%;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  z-index: 35;
+}
+
+.vr-watermark-pill {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: var(--vr-text-light);
+  font-size: 26px;
+  font-weight: 600;
+  padding: 6px 22px;
+  border-radius: 999px;
+  backdrop-filter: blur(6px);
+}
+
+/* Reusable Transitions & Micro-Motion */
+@keyframes vrPopIn {
+  0% { opacity: 0; transform: scale(0.86) translateY(12px); }
+  70% { opacity: 1; transform: scale(1.03) translateY(-2px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes vrCrossScaleIn {
+  0% { opacity: 0; transform: scale(0.96); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+.vr-anim-pop {
+  animation: vrPopIn 180ms var(--vr-ease-snap) forwards;
+}
+
+.vr-anim-scene {
+  animation: vrCrossScaleIn 167ms var(--vr-ease-snap) forwards;
+}

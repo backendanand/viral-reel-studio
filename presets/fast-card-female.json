@@ -1,0 +1,14 @@
+{
+  "theme": "crimson",
+  "caption_mode": "cardHighlight",
+  "words_per_caption": 3,
+  "font_scale": 0.95,
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+12%",
+  "pitch": "+2Hz",
+  "pause": 0.16,
+  "bgm_style": "upbeat",
+  "bgm_volume": 0.6,
+  "lufs": -14.1,
+  "transition_ms": 100
+}

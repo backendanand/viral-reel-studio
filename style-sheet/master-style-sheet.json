@@ -1,0 +1,196 @@
+{
+  "name": "viral-reel-master-style",
+  "version": "2.0.0",
+  "derivedFrom": [
+    "style reference/WhatsApp Video 2026-12-09 at 3.17.32 PM.mp4",
+    "style reference/WhatsApp Video 2026-12-09 at 3.17.47 PM.mp4",
+    "style reference/WhatsApp Video 2026-12-09 at 3.18.04 PM.mp4",
+    "style reference/WhatsApp Video 2026-12-09 at 3.18.28 PM.mp4",
+    "style reference/WhatsApp Video 2026-12-09 at 3.24.02 PM.mp4",
+    "style reference/WhatsApp Video 2026-12-09 at 3.24.07 PM.mp4",
+    "style reference/WhatsApp Video 2026-12-09 at 3.24.13 PM.mp4"
+  ],
+  "brand": {
+    "name": "Deosoft",
+    "legalName": "DEOSOFT IT SERVICES PRIVATE LIMITED",
+    "tagline": "Elevate Your Digital Future.",
+    "mission": "Mission: Grow • Scale • Succeed",
+    "ctaHeadline": "Connect with Deosoft Today!",
+    "website": "https://deosoft.net/",
+    "email": "info@deosoft.net",
+    "phones": ["+91 9931489693", "+91 9798374814"],
+    "instagramHandle": "@DEOSOFT_IT_SERVICES_PVT_LTD"
+  },
+  "canvas": {
+    "aspectRatio": "9:16",
+    "referenceResolutions": [
+      { "width": 720, "height": 1280, "fps": 24, "archetype": "motion-graphics-3d" },
+      { "width": 478, "height": 850, "fps": 30, "archetype": "spokesperson-corporate" }
+    ],
+    "exportResolution": { "width": 1080, "height": 1920 },
+    "fps": 30,
+    "durationTargetSec": [10, 15],
+    "codec": "h264",
+    "pixelFormat": "yuv420p"
+  },
+  "safeZones": {
+    "topBrandYPercent": [3, 9],
+    "stageYPercent": [0, 100],
+    "subjectSafeYPercent": [10, 78],
+    "floatingCalloutYPercent": [25, 58],
+    "captionYPercent": [68, 86],
+    "watermarkYPercent": [88, 94],
+    "horizontalPaddingPercent": 6
+  },
+  "colors": {
+    "backgroundDark": "#0A0B10",
+    "backgroundNavy": "#07131E",
+    "backgroundLight": "#EEF1F8",
+    "surfaceCard": "#FFFFFF",
+    "surfaceFrostedDark": "rgba(10, 14, 24, 0.78)",
+    "surfaceLowerThird": "#0F172A",
+    "textPrimaryLight": "#FFFFFF",
+    "textPrimaryDark": "#0F172A",
+    "textRoyalBlue": "#1E3A8A",
+    "accentGold": "#F5B841",
+    "accentCyan": "#22D3EE",
+    "accentBlue": "#2563EB",
+    "accentOrange": "#F97316",
+    "overlayDim": "rgba(5, 10, 20, 0.84)"
+  },
+  "themes": {
+    "darkGoldTech": {
+      "description": "Ref 3.17.32 & 3.17.47: Deep charcoal/black with glowing gold circuit trails, metallic gold 3D headings, and cyan holographic icons",
+      "background": "#0A0B10",
+      "accent": "#F5B841",
+      "secondaryAccent": "#38BDF8",
+      "text": "#FFFFFF",
+      "lumaAvg": 61.9
+    },
+    "lightSaas3D": {
+      "description": "Ref 3.18.04: Bright soft lavender-white 3D studio with floating geometric shapes and bold royal-blue typography",
+      "background": "#EEF1F8",
+      "accent": "#2563EB",
+      "secondaryAccent": "#F97316",
+      "text": "#1E3A8A",
+      "lumaAvg": 182.4
+    },
+    "cyberCyan": {
+      "description": "Ref 3.18.28: Deep midnight navy with electric cyan glow, smart-city / AI brain visuals, and white/cyan split headlines",
+      "background": "#07131E",
+      "accent": "#22D3EE",
+      "secondaryAccent": "#38BDF8",
+      "text": "#FFFFFF",
+      "lumaAvg": 62.6
+    },
+    "corporateSpokesperson": {
+      "description": "Ref 3.24.02, 3.24.07, 3.24.13: Full-bleed office presenter with top brand badge, clean callout tags, and dark IG contact outro",
+      "background": "#0F172A",
+      "accent": "#2563EB",
+      "secondaryAccent": "#F5B841",
+      "text": "#FFFFFF",
+      "lumaAvg": 84.4
+    }
+  },
+  "typography": {
+    "fontFamilyPrimary": "'Poppins', 'Inter', 'Noto Sans Devanagari', system-ui, sans-serif",
+    "fontFamilyNumeric": "'Poppins', 'Inter', monospace",
+    "topBadge": {
+      "fontSizePx": 30,
+      "fontWeight": 700,
+      "paddingPx": [10, 26],
+      "borderRadiusPx": 999,
+      "background": "#FFFFFF",
+      "color": "#1E3A8A"
+    },
+    "captionModes": {
+      "strokePop": {
+        "description": "Ref 3.17.32 / 3.17.47 / 3.18.28: Clean bold headline/caption with soft drop shadow and gold or cyan keyword highlight",
+        "fontSizePx": 58,
+        "fontWeight": 800,
+        "lineHeight": 1.2,
+        "color": "#FFFFFF",
+        "highlightColor": "#F5B841",
+        "textShadow": "0 4px 16px rgba(0,0,0,0.85), 0 0 6px rgba(0,0,0,0.9)",
+        "maxWordsPerChunk": 4,
+        "chunkDurationSec": [0.7, 1.5]
+      },
+      "cardHighlight": {
+        "description": "Ref 3.24.07: Crisp white skewed/rounded tag card with dark or royal-blue text and corporate blue accent",
+        "fontSizePx": 48,
+        "fontWeight": 800,
+        "lineHeight": 1.2,
+        "background": "#FFFFFF",
+        "color": "#0F172A",
+        "highlightColor": "#2563EB",
+        "borderRadiusPx": 10,
+        "paddingPx": [14, 30],
+        "boxShadow": "0 10px 28px rgba(0,0,0,0.32)"
+      },
+      "lowerThirdProgress": {
+        "description": "Ref 3.24.02: Dark frosted lower-third pill/band with top accent progress bar and gold/cyan highlight",
+        "fontSizePx": 46,
+        "fontWeight": 700,
+        "background": "rgba(10, 14, 24, 0.84)",
+        "color": "#FFFFFF",
+        "highlightColor": "#F5B841",
+        "progressGradient": "linear-gradient(90deg, #2563EB, #22D3EE)"
+      }
+    },
+    "defaultCaptionMode": "cardHighlight"
+  },
+  "transitions": {
+    "beatIntervalSec": [2.0, 3.5],
+    "sceneCrossfadeFrames": 5,
+    "sceneCrossfadeMs": 167,
+    "elementPopInMs": 200,
+    "endCardDurationSec": [2.5, 4.0],
+    "easingSnap": "cubic-bezier(0.22, 1, 0.36, 1)",
+    "easingSmooth": "cubic-bezier(0.4, 0, 0.2, 1)",
+    "patterns": [
+      "logo-particle-reveal (gold/cyan light sweep + scale 0.94 -> 1.0)",
+      "fast-cross-scale (5 frames / 167ms between 2-3.5s visual beats)",
+      "skewed-tag-slide (left-to-right slide-in for service/feature bars)",
+      "ig-contact-outro (dim backdrop to 0.84 + blur 6px + centered Deosoft logo, IG icon, phones & deosoft.net)"
+    ]
+  },
+  "soundDesign": {
+    "master": {
+      "targetLufs": -14.5,
+      "truePeakMaxDb": -0.9,
+      "sampleRate": 48000,
+      "channels": 2,
+      "lraTarget": [1.2, 6.0]
+    },
+    "voiceover": {
+      "engine": "edge-tts",
+      "recommendedVoices": [
+        "en-IN-PrabhatNeural",
+        "en-IN-NeerjaNeural",
+        "hi-IN-MadhurNeural",
+        "hi-IN-SwaraNeural"
+      ],
+      "rate": "+5%",
+      "pitch": "+0Hz",
+      "targetLufs": -14.5,
+      "sentencePauseSec": [0.15, 0.3]
+    },
+    "bgm": {
+      "style": "corporate-tech-upbeat",
+      "duckingDb": -18,
+      "sidechainThreshold": 0.03,
+      "sidechainRatio": 6
+    },
+    "sfxCues": {
+      "sceneTransition": { "type": "whoosh", "offsetFrames": -2, "gainDb": -8 },
+      "cardOrBubblePop": { "type": "pop", "offsetFrames": 0, "gainDb": -10 },
+      "revealOrHook": { "type": "ding", "offsetFrames": 0, "gainDb": -7 },
+      "logoEndCard": { "type": "chime", "offsetFrames": 0, "gainDb": -8 }
+    }
+  },
+  "whisper": {
+    "model": "small",
+    "wordTimestamps": true,
+    "maxWordsPerSubtitle": 4
+  }
+}

@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <title>आपका दिमाग आपको हर दिन धोखा देता है!</title>
+  <link rel="stylesheet" href="./master-style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <style>
+    .scene-card {
+      position: absolute; inset: 0; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 28px; padding: 0 54px;
+    }
+    .pill-tag {
+      background: rgba(255,255,255,0.12); border: 2px solid rgba(255,255,255,0.22);
+      padding: 12px 30px; border-radius: 999px; font-size: 34px; font-weight: 700; color: #fff;
+    }
+    .pill-tag.gold { background: #F7C531; color: #1A1D2E; border-color: #F7C531; }
+    .pill-tag.red { background: #E63946; color: #fff; border-color: #E63946; }
+    .pill-tag.teal { background: #2EC4B6; color: #0D1126; border-color: #2EC4B6; }
+    .msg-bubble {
+      background: #1E293B; border: 2px solid rgba(255,255,255,0.2); border-radius: 26px;
+      padding: 26px 38px; width: 760px; display: flex; align-items: center; justify-content: space-between;
+      box-shadow: 0 14px 34px rgba(0,0,0,0.4);
+    }
+    .vs-row { display: flex; gap: 28px; width: 100%; max-width: 920px; }
+    .vs-col {
+      flex: 1; border-radius: 28px; padding: 34px 24px; text-align: center;
+      display: flex; flex-direction: column; align-items: center; gap: 18px;
+    }
+    .vs-bad { background: rgba(230,57,70,0.16); border: 2px solid #E63946; }
+    .vs-real { background: rgba(46,196,182,0.18); border: 2px solid #2EC4B6; }
+    .cta-box {
+      background: #FFFFFF; color: #1A1D2E; border-radius: 30px; padding: 42px 48px;
+      text-align: center; width: 860px; box-shadow: 0 24px 60px rgba(0,0,0,0.55);
+      display: flex; flex-direction: column; align-items: center; gap: 24px;
+    }
+    .share-btn {
+      background: #2563EB; color: #fff; font-size: 38px; font-weight: 800;
+      padding: 18px 64px; border-radius: 18px;
+    }
+  </style>
+</head>
+<body>
+  <div id="root" class="vr-reel-canvas" data-composition-id="root" data-width="1080" data-height="1920" data-duration="65.96" data-fps="30">
+    <audio id="main-audio" src="./master_audio.wav" data-start="0"></audio>
+
+    <!-- Animated Top Progress Bar -->
+    <div class="vr-progress-track" style="z-index:40;">
+      <div id="prog-fill" class="vr-progress-fill" style="width:100%;transform-origin:left center;"></div>
+    </div>
+
+    <!-- Zone 1: Top Topic Pill -->
+    <div class="vr-top-pill-wrap">
+      <div class="vr-top-pill">🧠 दिमागी सच</div>
+    </div>
+
+    <!-- Zone 2: Center Storytelling Stage -->
+    <div class="vr-stage">
+
+      <!-- Scene 0: Hook -->
+      <div id="scene-0" class="clip scene-card" data-start="0.0" data-duration="7.912">
+        <svg width="390" height="390" viewBox="0 0 240 240">
+          <circle cx="120" cy="120" r="102" fill="rgba(230,57,70,0.12)" stroke="#E63946" stroke-width="4" stroke-dasharray="10 8"/>
+          <path d="M88 72 C62 72 52 96 58 118 C48 134 58 164 84 166 C92 178 112 178 118 164 L118 76 C110 72 98 72 88 72 Z" fill="#1E293B" stroke="#F7C531" stroke-width="5"/>
+          <path d="M152 72 C178 72 188 96 182 118 C192 134 182 164 156 166 C148 178 128 178 122 164 L122 76 C130 72 142 72 152 72 Z" fill="#1E293B" stroke="#2EC4B6" stroke-width="5"/>
+          <circle cx="120" cy="40" r="16" fill="#E63946"/>
+          <text x="120" y="47" text-anchor="middle" fill="#fff" font-size="22" font-weight="800">!</text>
+        </svg>
+        <div class="pill-tag red">हर दिन धोखा देने वाली चीज़?</div>
+        <div class="pill-tag gold">🧠 आपका अपना दिमाग!</div>
+      </div>
+
+      <!-- Scene 1: Curiosity -->
+      <div id="scene-1" class="clip scene-card" data-start="7.912" data-duration="7.864">
+        <svg width="340" height="340" viewBox="0 0 220 220">
+          <circle cx="110" cy="110" r="88" fill="#1E293B" stroke="#F7C531" stroke-width="5"/>
+          <line x1="110" y1="110" x2="110" y2="56" stroke="#F7C531" stroke-width="7" stroke-linecap="round"/>
+          <line x1="110" y1="110" x2="148" y2="128" stroke="#E63946" stroke-width="6" stroke-linecap="round"/>
+          <circle cx="110" cy="110" r="7" fill="#fff"/>
+          <path d="M168 38 A22 22 0 1 0 192 62 A16 16 0 1 1 168 38 Z" fill="#F7C531"/>
+        </svg>
+        <div class="pill-tag gold">🌙 पूरी रात... 02:00 AM</div>
+        <div class="pill-tag">💭 एक ही बात बार-बार सोचना</div>
+      </div>
+
+      <!-- Scene 2: Reality Check -->
+      <div id="scene-2" class="clip scene-card" data-start="15.776" data-duration="14.272">
+        <div style="display:flex;gap:20px;align-items:center;">
+          <div class="pill-tag red">🧩 अधूरी जानकारी</div>
+          <div style="font-size:48px;font-weight:800;color:#F7C531;">➔</div>
+          <div class="pill-tag gold">📖 मनगढ़ंत कहानी</div>
+        </div>
+        <svg width="260" height="260" viewBox="0 0 200 200">
+          <rect x="30" y="30" width="64" height="64" rx="12" fill="#2EC4B6"/>
+          <rect x="106" y="30" width="64" height="64" rx="12" fill="#F7C531"/>
+          <rect x="30" y="106" width="64" height="64" rx="12" fill="#F7C531"/>
+          <rect x="106" y="106" width="64" height="64" rx="12" fill="none" stroke="#E63946" stroke-width="5" stroke-dasharray="8 6"/>
+          <text x="138" y="148" text-anchor="middle" fill="#E63946" font-size="34" font-weight="800">?</text>
+        </svg>
+        <div class="pill-tag teal">और हम उसे सच मान लेते हैं!</div>
+      </div>
+
+      <!-- Scene 3: Comparison -->
+      <div id="scene-3" class="clip scene-card" data-start="30.048" data-duration="16.84">
+        <div class="msg-bubble">
+          <div style="font-size:36px;font-weight:700;">💬 मैसेज देखा गया</div>
+          <div style="font-size:32px;font-weight:800;color:#38BDF8;">✓✓ Seen • No Reply</div>
+        </div>
+        <div class="vs-row">
+          <div class="vs-col vs-bad">
+            <div style="font-size:70px;">😠</div>
+            <div style="font-size:34px;font-weight:800;">दिमाग की कहानी</div>
+            <div class="pill-tag red">शायद नाराज़ है!</div>
+          </div>
+          <div class="vs-col vs-real">
+            <div style="font-size:70px;">💼</div>
+            <div style="font-size:34px;font-weight:800;">असल सच्चाई</div>
+            <div class="pill-tag teal">शायद Busy हो!</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scene 4: Impact -->
+      <div id="scene-4" class="clip scene-card" data-start="46.888" data-duration="8.608">
+        <div style="font-size:112px;">🔍💡</div>
+        <div class="pill-tag gold">हर सोच सच नहीं होती!</div>
+        <div class="pill-tag">अपनी सोच पर शक करना सीखें</div>
+      </div>
+
+      <!-- Scene 5: CTA -->
+      <div id="scene-5" class="clip scene-card" data-start="55.496" data-duration="10.464" style="background:rgba(10,14,30,0.72);">
+        <div class="cta-box">
+          <div style="font-size:44px;font-weight:800;">सोचने से पहले <span style="color:#E63946;">सच</span> जानिए!</div>
+          <div style="font-size:32px;font-weight:700;color:#334155;">सबसे बड़ी परेशानी = हमारी अपनी सोच</div>
+          <div class="share-btn">📤 किसी Overthinker को शेयर करो</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Zone 3: Word-Synced Captions -->
+    <div class="vr-caption-zone">
+      <div id="cap-0" class="clip vr-caption-stroke vr-anim-pop" data-start="0.0" data-duration="1.38" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">एक ऐसी <span class="hl">चीज़</span></div>
+      <div id="cap-1" class="clip vr-caption-stroke vr-anim-pop" data-start="1.38" data-duration="1.2" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">है जो <span class="hl">आपको</span></div>
+      <div id="cap-2" class="clip vr-caption-stroke vr-anim-pop" data-start="2.58" data-duration="2.52" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">हर दिन <span class="hl">धोखा</span></div>
+      <div id="cap-3" class="clip vr-caption-stroke vr-anim-pop" data-start="5.1" data-duration="1.3" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;"><span class="hl">देती</span> है और</div>
+      <div id="cap-4" class="clip vr-caption-stroke vr-anim-pop" data-start="6.4" data-duration="1.232" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">वो है <span class="hl">आपका</span></div>
+      <div id="cap-5" class="clip vr-caption-stroke vr-anim-pop" data-start="6.36" data-duration="1.272" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">अपना <span class="hl">दिमाग!</span></div>
+      <div id="cap-6" class="clip vr-caption-stroke vr-anim-pop" data-start="7.912" data-duration="1.148" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;"><span class="hl">कभी</span> ऐसा हुआ है</div>
+      <div id="cap-7" class="clip vr-caption-stroke vr-anim-pop" data-start="9.06" data-duration="0.98" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">कि <span class="hl">किसी</span> ने आपको</div>
+      <div id="cap-8" class="clip vr-caption-stroke vr-anim-pop" data-start="10.04" data-duration="1.58" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;"><span class="hl">कुछ</span> कहा और आप</div>
+      <div id="cap-9" class="clip vr-caption-stroke vr-anim-pop" data-start="11.62" data-duration="1.26" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;"><span class="hl">पूरी</span> रात उसी बात</div>
+      <div id="cap-10" class="clip vr-caption-stroke vr-anim-pop" data-start="12.88" data-duration="0.88" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">के बारे में <span class="hl">सोचते</span></div>
+      <div id="cap-11" class="clip vr-caption-stroke vr-anim-pop" data-start="13.76" data-duration="1.736" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;"><span class="hl">रहे?</span></div>
+      <div id="cap-12" class="clip vr-caption-stroke vr-anim-pop" data-start="15.776" data-duration="0.644" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">असल में <span class="hl">हमारा</span> दिमाग</div>
+      <div id="cap-13" class="clip vr-caption-stroke vr-anim-pop" data-start="16.42" data-duration="1.38" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">हर <span class="hl">बात</span> को सच</div>
+      <div id="cap-14" class="clip vr-caption-stroke vr-anim-pop" data-start="17.8" data-duration="1.2" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">नहीं <span class="hl">मानता।</span> कई बार</div>
+      <div id="cap-15" class="clip vr-caption-stroke vr-anim-pop" data-start="19.0" data-duration="2.24" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">वो अधूरी <span class="hl">जानकारी</span> के</div>
+      <div id="cap-16" class="clip vr-caption-stroke vr-anim-pop" data-start="21.24" data-duration="1.46" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">आधार पर अपनी <span class="hl">कहानी</span></div>
+      <div id="cap-17" class="clip vr-caption-stroke vr-anim-pop" data-start="22.7" data-duration="1.32" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">बना <span class="hl">लेता</span> है। और</div>
+      <div id="cap-18" class="clip vr-caption-stroke vr-anim-pop" data-start="24.02" data-duration="2.38" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">हम उसी <span class="hl">कहानी</span> को</div>
+      <div id="cap-19" class="clip vr-caption-stroke vr-anim-pop" data-start="26.4" data-duration="1.42" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">सच <span class="hl">समझने</span> लगते हैं।</div>
+      <div id="cap-20" class="clip vr-caption-stroke vr-anim-pop" data-start="30.048" data-duration="0.672" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">किसी ने आपका <span class="hl">मैसेज</span></div>
+      <div id="cap-21" class="clip vr-caption-stroke vr-anim-pop" data-start="30.72" data-duration="1.46" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">देख लिया <span class="hl">लेकिन</span> Reply</div>
+      <div id="cap-22" class="clip vr-caption-stroke vr-anim-pop" data-start="32.18" data-duration="2.68" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">नहीं किया। आपका <span class="hl">दिमाग</span></div>
+      <div id="cap-23" class="clip vr-caption-stroke vr-anim-pop" data-start="34.86" data-duration="1.76" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;"><span class="hl">तुरंत</span> सोचने लगता है</div>
+      <div id="cap-24" class="clip vr-caption-stroke vr-anim-pop" data-start="36.62" data-duration="1.26" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">कि शायद वो <span class="hl">नाराज़</span></div>
+      <div id="cap-25" class="clip vr-caption-stroke vr-anim-pop" data-start="37.88" data-duration="2.66" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">है <span class="hl">शायद</span> उसे आपसे</div>
+      <div id="cap-26" class="clip vr-caption-stroke vr-anim-pop" data-start="40.54" data-duration="1.42" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">बात <span class="hl">नहीं</span> करनी। जबकि</div>
+      <div id="cap-27" class="clip vr-caption-stroke vr-anim-pop" data-start="41.96" data-duration="2.04" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">हो <span class="hl">सकता</span> है वो</div>
+      <div id="cap-28" class="clip vr-caption-stroke vr-anim-pop" data-start="44.0" data-duration="1.12" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;"><span class="hl">सिर्फ</span> Busy हो!</div>
+      <div id="cap-29" class="clip vr-caption-stroke vr-anim-pop" data-start="46.888" data-duration="0.632" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">याद <span class="hl">रखिए</span> हर</div>
+      <div id="cap-30" class="clip vr-caption-stroke vr-anim-pop" data-start="47.52" data-duration="2.0" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">वो <span class="hl">चीज़</span> सच</div>
+      <div id="cap-31" class="clip vr-caption-stroke vr-anim-pop" data-start="49.52" data-duration="1.3" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;"><span class="hl">नहीं</span> होती जो</div>
+      <div id="cap-32" class="clip vr-caption-stroke vr-anim-pop" data-start="50.82" data-duration="1.82" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">आपका <span class="hl">दिमाग</span> आपको</div>
+      <div id="cap-33" class="clip vr-caption-stroke vr-anim-pop" data-start="52.64" data-duration="2.576" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;"><span class="hl">सोचने</span> पर मजबूर</div>
+      <div id="cap-34" class="clip vr-caption-stroke vr-anim-pop" data-start="53.828" data-duration="1.388" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;"><span class="hl">करता</span> है।</div>
+      <div id="cap-35" class="clip vr-caption-stroke vr-anim-pop" data-start="55.496" data-duration="1.464" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;"><span class="hl">सोचने</span> से पहले</div>
+      <div id="cap-36" class="clip vr-caption-stroke vr-anim-pop" data-start="56.96" data-duration="2.56" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">सच जानिए। <span class="hl">क्योंकि</span></div>
+      <div id="cap-37" class="clip vr-caption-stroke vr-anim-pop" data-start="59.52" data-duration="2.58" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;"><span class="hl">कभी-कभी</span> हमारी सबसे</div>
+      <div id="cap-38" class="clip vr-caption-stroke vr-anim-pop" data-start="62.1" data-duration="1.7" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">बड़ी <span class="hl">परेशानी</span> हमारी</div>
+      <div id="cap-39" class="clip vr-caption-stroke vr-anim-pop" data-start="63.8" data-duration="1.56" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;"><span class="hl">अपनी</span> सोच होती</div>
+      <div id="cap-40" class="clip vr-caption-stroke vr-anim-pop" data-start="63.716" data-duration="1.644" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;"><span class="hl">है!</span></div>
+    </div>
+
+    <!-- Zone 4: Watermark -->
+    <div class="vr-watermark">
+      <div class="vr-watermark-pill">@viral.studio</div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#prog-fill", { scaleX: 0 }, { scaleX: 1, duration: 65.96, ease: "none" }, 0);
+    const beatStarts = [0.0, 7.912, 15.776, 30.048, 46.888, 55.496];
+    beatStarts.forEach((st, idx) => {
+      tl.fromTo(`#scene-${idx}`, { opacity: 0, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.167, ease: "power3.out" }, st);
+    });
+    window.__timelines = window.__timelines || {};
+    window.__timelines["root"] = tl;
+  </script>
+</body>
+</html>

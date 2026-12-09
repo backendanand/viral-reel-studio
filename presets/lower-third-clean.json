@@ -1,0 +1,14 @@
+{
+  "theme": "spotlight",
+  "caption_mode": "lowerThirdProgress",
+  "words_per_caption": 4,
+  "font_scale": 1.0,
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "pause": 0.25,
+  "bgm_style": "minimal",
+  "bgm_volume": 0.45,
+  "lufs": -14.1,
+  "transition_ms": 167
+}

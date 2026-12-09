@@ -1,0 +1,14 @@
+{
+  "theme": "midnight",
+  "caption_mode": "strokePop",
+  "words_per_caption": 4,
+  "font_scale": 1.0,
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+4%",
+  "pitch": "-2Hz",
+  "pause": 0.35,
+  "bgm_style": "mystery",
+  "bgm_volume": 0.55,
+  "lufs": -14.1,
+  "transition_ms": 167
+}
